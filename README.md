@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Termux%20Ubuntu%20+%20SYDONIA&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Environnement%20Linux%20XFCE4%20%26%20OpenWebStart%20sur%20Android%20(Sans%20Root)&descAlignY=62&descSize=16" width="100%" />
-</div>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00E676&center=true&vCenter=true&width=650&lines=Installation+automatis%C3%A9e+en+une+seule+commande;Ubuntu+PRoot+%2B+Bureau+XFCE4+%2B+Termux-X11;OpenWebStart+1.14.1+%2B+Java+11+%2B+Liberica+JRE+8;Pr%C3%AAt+pour+SYDONIA+World+sur+Android" alt="Animation présentation" />
 </p>
